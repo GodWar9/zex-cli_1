@@ -48,7 +48,7 @@ const COMMANDS = [
   { name: '/export-finetune',    desc: 'Export fine-tuning dataset (JSONL)' },
   { name: '/org',                desc: 'Show org settings and policies' },
   { name: '/audit',              desc: 'Show persistent audit log' },
-  { name: '/login <creds>',      desc: 'Authenticate (LDAP/SAML/API-key)' },
+  { name: '/login <creds>',      desc: 'Authenticate with an API key' },
   { name: '/config',             desc: 'View user config' },
   { name: '/resume',             desc: 'Load last session' },
   { name: '/security',           desc: 'Security event log' },

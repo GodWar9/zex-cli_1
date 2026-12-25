@@ -24,7 +24,7 @@
     "build:packages": "npm run build:core && npm run build:cli-npm",
     "benchmark": "bun run benchmarks/run-benchmark.ts",
     "test": "node --experimental-strip-types --test test-offline.ts",
-    "test:enterprise": "node --experimental-strip-types --test test-enterprise.ts",
+    "test:enterprise": "node --experimental-strip-types --test test-enterprise.ts test-auth-security.ts",
     "test:integration": "node --experimental-strip-types --test test-integration.ts",
     "ci": "npm run typecheck && npm test && npm run test:providers && npm run test:config && npm run test:local-doctor && npm run test:lifecycle && npm run test:terminal-providers && npm run test:tools && npm run test:enterprise && npm run test:package && npm run test:e2e",
     "typecheck": "tsc --noEmit",
